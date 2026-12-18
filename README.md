@@ -1,5 +1,15 @@
 # EAST Dashboard: AI-assisted project learning platform
 
+## Start here: what I built
+
+I built the EAST Dashboard in Base44 for a class where students are working on different community projects at different speeds. It gives students one place to set weekly goals, check in with evidence, and reflect. On my side, visual reports connect that work to EAST learning standards so I can see where students are progressing and where they need support.
+
+**[Try the check-in demo](https://hamaeast.github.io/east-classroom-ai-portfolio/#checkin)** · [Explore standards and evidence](https://hamaeast.github.io/east-classroom-ai-portfolio/#standards) · [Open teacher review](https://hamaeast.github.io/east-classroom-ai-portfolio/#teacher) · [Education portfolio](https://hamaeast.github.io/education-portfolio/)
+
+**One design decision worth trying:** In the check-in demo, choose the sample with a private link and submit through the two feedback rounds. The check-in goes through even when the evidence link cannot be opened. The dashboard flags the issue instead of making a student lose their submission; the teacher can inspect the work separately. [See what changed and why](docs/iterations.md).
+
+The public demo uses fictional student work and prerecorded AI responses. It does not connect to the classroom app.
+
 A classroom web app for a junior-high **EAST** program. Students plan work with weekly goals, report progress in weekly check-ins backed by evidence, and complete assignments and reflections. The teacher reviews all of it in one place. AI gives students short feedback, inspects their evidence links, scores work against rubrics, and drafts learning summaries. The teacher stays in charge of grades and final judgments.
 
 **Designed by Aspen Ham, EAST facilitator.** Built on [Base44](https://base44.com) with AI-assisted development (see [My role](#my-role)).
